@@ -6,7 +6,10 @@ Quill is design for simplicity, customization and productivity. It is very optim
 
 <img width="1245" height="759" alt="image" src="https://github.com/user-attachments/assets/4508fef8-6a8f-4676-ad42-d0f127a51e79" />
 
+## Installation
+Head down to releases on this repository and download `Quill-Setup-a1.exe`. One downloaded, launch the installer. You will see a window saying "Windows protected your PC". Click on "More information" and select "Run anyway". This will install Quill. Once installed, a shortcut will appear on your desktop and the application will be added to the Windows Start menu.
 > [!WARNING]
 > Keep in mind that this project is in alpha. You may experience bugs.
-
-_Quill is licenced under the MIT Licence._
+> 
+## Licence
+Quill is licenced under the [MIT Licence](https://github.com/niraadev/quill/blob/main/LICENSE).
